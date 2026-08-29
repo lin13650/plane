@@ -1,0 +1,2 @@
+placeholder - 实际logo由运行时在线URL加载
+image_url: https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Tank%20battle%20game%20background%20with%20WavePeak%20Elite%20wave%20logo%20repeating%20pattern%2C%20dark%20navy%20blue%20tech%20style%20with%20teal%20to%20cyan%20to%20green%20waves%2C%20dark%20background%2C%20futuristic%20cyberpunk%20military%20theme%2C%20seamless%20pattern%2C%20low%20contrast%20subtle%20watermark&image_size=landscape_16_9
